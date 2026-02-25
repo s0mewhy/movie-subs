@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.MOV
+*.mp4
+*.srt
